@@ -1,0 +1,11 @@
+.metadata/
+**/Debug/
+**/Release/
+SmartEdgeIO_TinyML_F446RE/Middlewares/Third_Party/EdgeImpulse_Motion_Classification_-_Continuo_MachineLearning/
+*.o
+*.elf
+*.map
+*.list
+*.bin
+*.hex
+*.srec
