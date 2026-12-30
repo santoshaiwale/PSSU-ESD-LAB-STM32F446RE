@@ -15,6 +15,14 @@
   *
   ******************************************************************************
   */
+/*
+ * Copyright (c) 2026
+ * Author: Santosh Aiwale
+ * Company: Smartedgeio systemes
+ * Contact: +91 8698697757
+ * Website: www.smartedgeio.com
+ * Email: info@smartedgeio.com
+ */
 /* USER CODE END Header */
 /* Includes ------------------------------------------------------------------*/
 #include "main.h"
